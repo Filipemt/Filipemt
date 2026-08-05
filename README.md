@@ -6,7 +6,7 @@
 
 Olá, me chamo Filipe Mota.
 
-Estudante de Ciência da Computação (7º semestre) na Universidade Católica de Brasília e apaixonado por tecnologia, sempre focado em colocar a mão na massa;
+Graduando em Ciência da Computação na Universidade Católica de Brasília e apaixonado por tecnologia, sempre focado em colocar a mão na massa;
 Atualmente, atuo com desenvolvimento Back-end Java e Spring, aplicando meus conhecimentos em projetos práticos.
 
 Participo do desenvolvimento de um sistema de gestão e reserva de salas atuando no back-end com Java e Spring; 
