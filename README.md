@@ -9,9 +9,6 @@ Olá, me chamo Filipe Mota.
 Graduando em Ciência da Computação na Universidade Católica de Brasília e apaixonado por tecnologia, sempre focado em colocar a mão na massa;
 Atualmente, atuo com desenvolvimento Back-end Java e Spring, aplicando meus conhecimentos em projetos práticos.
 
-Participo do desenvolvimento de um sistema de gestão e reserva de salas atuando no back-end com Java e Spring; 
-
-Também atuo no desenvolvimento de aplicações web, criando e dando manutenção em sites e aplicativos utilizando HTML, CSS, JavaScript e React;
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Filipemt&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=vue-dark&locale=en&hide_border=false" height="150" alt="stats graph"  />
   <img src="https://streak-stats.demolab.com?user=Filipemt&locale=en&mode=daily&theme=vue-dark&hide_border=false&border_radius=5" height="150" alt="streak graph"  />
