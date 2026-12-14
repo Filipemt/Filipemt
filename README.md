@@ -17,7 +17,7 @@
 
 Desenvolvedor Full Stack com mais de 2 anos de experiência construindo e mantendo sistemas corporativos em **Java/Spring Boot** no back-end e **Angular** no front-end.
 
-- Hoje na **Foursys**, migrando mais de 80 microsserviços do domínio de centro de custo de um grande banco (Java 17/21, Spring Boot, Angular 19, MongoDB, GitHub Actions)
+- Hoje na **Foursys**, migrando mais de 50 microsserviços do domínio de centro de custo de um grande banco (Java 17/21, Spring Boot, Angular 19, MongoDB, GitHub Actions)
 - Antes, na **Mirante Tecnologia**, desenvolvi sistemas do Exército Brasileiro: plataforma de laudos médicos, automação do Boletim Oficial e sustentação de um sistema logístico legado com 98% de cobertura de testes
 - Na **Zansk Tech**, reduzi em ~88% o tempo de resposta das listagens de uma API de gestão odontológica (índices, fim do N+1, cache)
 - Cursando Ciência da Computação na Universidade Católica de Brasília
